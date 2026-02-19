@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.whole {
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: white;
+    width: 300px;
+    height: 350px;
+}
+
+.img img {
+    width: 100%;
+    margin: 0%;
+    object-fit: cover;
+    padding: 2px;
+    border-radius: 15px;
+
+}
+
+.text {
+    text-align: center;
+    padding: 25px;
+}
+
+.button {
+    text-align: center;
+    border-radius: 7px;
+}
+
+.button button {
+    background-color: rgb(200, 159, 237);
+}
